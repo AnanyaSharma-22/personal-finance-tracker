@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/* Dark mode: ThemeContext adds the "dark" class to <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  /* Page background and text colour for light and dark mode */
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.5;
+  }
+
+  /* Headings: slightly tighter letter spacing */
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.01em;
+  }
+
+  /* Numbers in tables line up neatly */
+  table {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Show the hand cursor on buttons (Tailwind v4 removed it) */
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  /* Visible focus outline for keyboard users */
+  :focus-visible {
+    outline: 2px solid var(--color-indigo-500);
+    outline-offset: 2px;
+  }
+
+  /* Text highlight colour */
+  ::selection {
+    @apply bg-indigo-100 text-indigo-900 dark:bg-violet-500/30 dark:text-white;
+  }
+
+  /* Date pickers and scrollbars follow dark mode */
+  .dark input,
+.dark select,
+.dark textarea {
+  color-scheme: dark;
+}
+}
