@@ -4,6 +4,7 @@ A full-stack personal finance management application built to help users track i
 
 **Live Application:** https://personal-finance-tracker-six-self.vercel.app/
 
+**API Documentation:** https://personal-finance-tracker-7r04.onrender.com/api-docs
 
 
 ---
@@ -267,7 +268,7 @@ The backend API is documented using Swagger/OpenAPI.
 
 **Live API Documentation:**
 
-https://personal-finance-api.onrender.com/api-docs
+https://personal-finance-api.onrender.co/api-docs
 
 Local API documentation:
 
@@ -291,9 +292,9 @@ The application is deployed using cloud hosting services.
 ### Production URLs
 
 - **Application:** https://personal-finance-tracker-six-self.vercel.app/
-- **Backend:** https://personal-finance-api.onrender.com/
-- **API Health Check:** https://personal-finance-api.onrender.com/api/health
-- **Swagger Documentation:** https://personal-finance-api.onrender.com/api-docs
+- **Backend:** https://personal-finance-tracker-7r04.onrender.com
+- **API Health Check:** https://personal-finance-tracker-7r04.onrender.com/api/health
+- **Swagger Documentation:** https://personal-finance-tracker-7r04.onrender.com/api-docs
 
 Production environment variables and credentials are configured through the hosting providers and are not stored in the repository.
 
