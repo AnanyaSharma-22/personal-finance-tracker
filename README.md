@@ -4,9 +4,7 @@ A full-stack personal finance management application built to help users track i
 
 **Live Application:** https://personal-finance-tracker-six-self.vercel.app/
 
-**Backend API:** https://personal-finance-api.onrender.com/
 
-**API Documentation:** https://personal-finance-api.onrender.com/api-docs
 
 ---
 
